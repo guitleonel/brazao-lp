@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="sharp" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brazão Usinagem: usinagem, caldeiraria e manutenção industrial em Diadema</title>
+<meta name="claude:search" content="Protótipo de landing page de uma página para uma oficina de usinagem industrial: hero verde com foto de medição, serviços com uma foto de polia que desliza da peça gasta para a nova na rolagem, quatro passos de trabalho em fundo grafite, contato com WhatsApp e rodapé. Site institucional pensado primeiro para o celular.">
+<meta name="description" content="Oficina de usinagem em Diadema desde 1991. Traga a amostra gasta ou o desenho: a Brazão mede, usina e entrega a peça pronta.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brazão Usinagem · Diadema, desde 1991">
+<meta property="og:description" content="Usinagem, caldeiraria e manutenção industrial. Peças por amostra ou desenho.">
+<meta property="og:image" content="https://brazao-lp.pages.dev/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1D6B47">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+html,body{background:#1D6B47}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+a,button{touch-action:manipulation}
+.btn,.menu-btn,.nav a{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+@font-face{font-family:"Archivo";src:url("fonts/archivo-wdth.woff2") format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
+:root{
+  --verde:#1D6B47;--vermelho:#C63A2F;--branco:#F7F5F0;--grafite:#2F3336;--verde-claro:#DDE9E2;--aco:#9BA1A4;
+  --bg:#F7F5F0;--ink:#2F3336;--action:#C63A2F;--ease:cubic-bezier(.2,.8,.2,1);
+  --max:1280px;--gutter:64px;--header:72px;
+  --font:"Archivo",system-ui,sans-serif;
+}
+@media (max-width:767px){:root{--gutter:20px;--header:60px}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit}
+.skip{min-height:44px;display:inline-flex;align-items:center;position:absolute;left:12px;top:-60px;z-index:100;background:var(--branco);color:var(--grafite);padding:12px 16px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+:is(.site-header,.mobile-menu,.hero,.como,.rodape,.cta-band) :focus-visible{outline-color:#fff}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--verde);color:#fff;height:var(--header)}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:40px}
+.brand{display:inline-flex;align-items:center;min-height:44px;color:#fff}
+.logo{height:34px;width:auto}
+.nav{display:flex;gap:32px;margin-inline-start:auto}
+.nav a{font-size:15px;font-weight:500;color:rgba(255,255,255,.88);text-decoration:none;padding:12px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform 240ms var(--ease)}
+@media (hover:hover) and (pointer:fine){.nav a:hover{color:#fff}.nav a:hover::after{transform:scaleX(1)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;font:600 15px/1 var(--font);text-decoration:none;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:background-color 150ms var(--ease),color 150ms var(--ease),border-color 150ms var(--ease),transform 90ms var(--ease)}
+.btn--primary{background:var(--vermelho);color:#fff}
+@media (hover:hover) and (pointer:fine){html:not([data-motion="off"]) .btn--primary:hover{background:#A42E25}html:not([data-motion="off"]) .btn--secondary:hover{background:#fff;color:var(--verde);border-color:#fff}html:not([data-motion="off"]) .btn--white:hover{background:var(--branco);color:#A42E25}.dados .link:hover,.dados dd a:hover{color:var(--grafite)}}
+.btn:active{transform:scale(.97)}
+.btn--primary:active{background:#A42E25}
+.btn--secondary{border-color:rgba(255,255,255,.9);color:#fff;background:transparent}
+.btn--sm{min-height:44px;padding:0 18px;font-size:14px;font-variant-numeric:tabular-nums}
+.menu-btn{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--verde);color:#fff;display:grid;grid-template-columns:44fr 56fr;min-height:clamp(640px,calc(100svh - var(--header)),860px);border-bottom:8px solid var(--vermelho)}
+.hero__text{display:flex;flex-direction:column;justify-content:center;padding-block:72px;padding-inline-start:max(var(--gutter),calc((100vw - var(--max))/2));padding-inline-end:56px}
+.label{margin:0 0 24px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.hero h1{margin:0;font-weight:600;font-stretch:112%;font-size:clamp(2.5rem,1.6rem + 3.4vw,4.5rem);line-height:1.02;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.hero__lead{margin:28px 0 0;max-width:40ch;font-size:18px;line-height:1.55;color:#fff}
+.hero__actions{display:flex;gap:12px;margin-top:44px;flex-wrap:wrap}
+.hero__media{position:relative;margin:0;overflow:hidden;min-height:100%}
+.hero__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+.only-mobile{display:none}
+
+@media (max-width:1023px){
+  .nav{gap:22px}.nav a{font-size:14px}
+  .hero{grid-template-columns:1fr 1fr}
+  .hero__text{padding-inline-end:36px}
+}
+@media (max-width:899px){
+  .nav,.header-cta{display:none}
+  .menu-btn{display:inline-flex;margin-inline-start:auto;width:48px;height:48px;align-items:center;justify-content:center;background:none;border:0;color:#fff;cursor:pointer;margin-inline-end:-12px}
+  .menu-btn span{display:block;width:24px;height:2px;background:currentColor;position:relative;transition:transform 200ms var(--ease)}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:24px;height:2px;background:currentColor;transition:transform 200ms var(--ease)}
+  .menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+  .menu-btn[aria-expanded="true"] span{background:transparent}
+  .menu-btn[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+  .logo{height:28px}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero__text{padding:40px var(--gutter) 36px}
+  .hero__lead{font-size:17px;margin-top:20px}
+  .hero__actions{margin-top:32px}
+  .hero__actions .btn{width:100%}
+  .hero__actions .btn--secondary,.only-desktop{display:none}
+  .only-mobile{display:inline}
+  .hero__media{aspect-ratio:1/1;min-height:0}
+  .hero__media img{object-position:62% 55%}
+}
+@media (min-width:640px) and (max-width:899px){.hero__media{aspect-ratio:4/3}}
+
+/* mobile menu */
+.mobile-menu{position:fixed;inset:var(--header) 0 0 0;z-index:49;background:var(--verde);color:#fff;padding:24px var(--gutter) calc(32px + env(safe-area-inset-bottom));display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity 200ms var(--ease),transform 200ms var(--ease),visibility 0s 200ms}
+.mobile-menu.is-open{opacity:1;visibility:visible;transform:none;transition:opacity 200ms var(--ease),transform 200ms var(--ease)}
+.mobile-menu nav a{display:block;padding:18px 0;font-size:24px;font-weight:600;font-stretch:112%;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
+.mobile-menu .btn{margin-top:auto;width:100%}
+.mobile-menu .tel{display:block;text-align:center;margin-top:12px;padding:14px 12px;font-weight:500;color:rgba(255,255,255,.85);text-decoration:none;font-variant-numeric:tabular-nums}
+@media (min-width:900px){.mobile-menu{display:none}}
+
+html{scroll-padding-top:var(--header)}
+.sec-label{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#A9302A}
+h2{margin:0;font-weight:600;font-stretch:112%;font-size:clamp(2rem,1.3rem + 2.4vw,3.4rem);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h3{margin:0;font-weight:600;font-stretch:108%;font-size:21px;line-height:1.2;letter-spacing:-.01em}
+p{text-wrap:pretty}
+
+/* serviços */
+.servicos{background:var(--branco);color:var(--grafite);padding-top:112px}
+.servicos__head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+.servicos__head>p{margin:0;max-width:44ch;font-size:18px;line-height:1.55;color:#4d5256;justify-self:end}
+.polias{position:relative;height:220svh;margin-top:56px}
+.polias__sticky{position:sticky;top:var(--header);height:calc(100svh - var(--header));display:flex;align-items:center}
+.polias__inner{width:100%;display:flex;flex-direction:column;align-items:center;gap:20px}
+.polias__frame{position:relative;margin:0;overflow:hidden;background:#3a3d3f;width:min(100%,calc((100svh - var(--header) - 140px) * 4 / 3));aspect-ratio:4/3}
+.polias__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.is-live .polias__frame img{inset:auto;left:0;top:0;max-width:none;height:auto;object-fit:fill;will-change:transform}
+.polias__caps{width:min(100%,calc((100svh - var(--header) - 140px) * 4 / 3));display:grid;grid-template-columns:1fr 1fr;gap:24px;font-size:16px;font-weight:500}
+.polias__caps span{display:block;font-size:12px;font-weight:600;letter-spacing:.18em;color:#A9302A;margin-bottom:4px}
+.polias__caps p{margin:0;transition:opacity 300ms var(--ease)}
+.polias__caps p:last-child{text-align:right}
+.polias__caps .cap-extra{font-style:normal}
+.is-live .polias__caps p{color:#6b7073;transition:color 300ms var(--ease)}.is-live .polias__caps p.on{color:var(--grafite)}
+.polias__bar{width:min(100%,calc((100svh - var(--header) - 140px) * 4 / 3));height:2px;background:#d9d6cf;position:relative;overflow:hidden}
+.polias__bar i{position:absolute;inset:0;background:var(--vermelho);transform-origin:left;transform:scaleX(0)}
+.polias--static{height:auto}.polias--static .polias__sticky{position:static;height:auto}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:96px 72px}
+.card{background:#fff;border:1px solid #e4e1da;display:flex;flex-direction:column}
+.card--foto{grid-column:1/-1;display:grid;grid-template-columns:7fr 5fr}
+.card--texto{padding:32px 28px;border-top:3px solid var(--verde)}
+.card__img{margin:0;aspect-ratio:16/9;overflow:hidden}
+.card__img img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.card--foto .card__body{padding:48px 44px;display:flex;flex-direction:column;justify-content:center}
+.card--foto h3{font-size:clamp(1.5rem,1.1rem + 1vw,2rem)}
+.card--foto p{font-size:18px;max-width:36ch}
+@media (max-width:1100px) and (min-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card p{margin:10px 0 0;font-size:16px;line-height:1.55;color:#4d5256}
+.cta-band{grid-column:1/-1;background:var(--vermelho);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:32px;padding:36px 40px}
+.cta-band p{margin:0;font-weight:600;font-stretch:108%;font-size:clamp(1.35rem,1rem + 1vw,1.9rem);line-height:1.15;letter-spacing:-.01em;max-width:24ch}
+.btn--white{background:#fff;color:var(--vermelho)}
+
+
+/* como trabalhamos */
+.como{background:var(--grafite);color:#fff;display:grid;grid-template-columns:5fr 7fr}
+.como__img{margin:0;position:relative;min-height:100%}
+.como__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.como__text{padding-block:112px;padding-inline-start:72px;padding-inline-end:max(var(--gutter),calc((100vw - var(--max))/2))}
+.como .sec-label{color:#EE8A7F}
+.passos{list-style:none;margin:48px 0 0;padding:0;counter-reset:p}
+.passos li{display:grid;grid-template-columns:56px 1fr;gap:8px;padding:24px 0;border-top:1px solid rgba(255,255,255,.16);font-size:18px;line-height:1.5;color:rgba(255,255,255,.88);transition:opacity 400ms var(--ease)}
+.passos li:last-child{border-bottom:1px solid rgba(255,255,255,.16)}
+.passos b{font-weight:600;color:#EE8A7F;font-variant-numeric:tabular-nums}
+.passos li span{transition:color 400ms var(--ease)}
+.is-live .passos li span{color:rgba(255,255,255,.62)}.is-live .passos li.on span{color:#fff}
+
+/* contato */
+.contato{position:relative;overflow:hidden;background:var(--verde-claro);color:var(--grafite);padding-block:112px}
+.contato .wrap{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+.contato__lead{margin:24px 0 0;font-size:18px;line-height:1.55;color:#3f4447;max-width:40ch}
+.contato .btn{margin-top:36px}
+.dados{margin:0;display:grid;gap:0;background:#fff;padding:8px 32px}
+.dados div{padding:22px 0;border-bottom:1px solid #e4e1da}.dados div:last-child{border-bottom:0}
+.dados dt{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#6b7073}
+.dados dd{margin:6px 0 0;font-size:18px;line-height:1.45;font-weight:500}
+.dados dd a{display:inline-block;padding:12px 0;margin:-12px 0 -10px;text-decoration:underline;text-decoration-color:rgba(47,51,54,.3);text-underline-offset:4px}
+.dados .link{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;font-size:15px;color:var(--verde);text-decoration:underline;text-underline-offset:3px}
+
+.linhas{position:absolute;right:-180px;bottom:-220px;width:620px;height:620px;color:var(--verde);opacity:.16;pointer-events:none}
+
+/* rodapé */
+.rodape{background:var(--verde);color:#fff;padding:56px 0 calc(40px + env(safe-area-inset-bottom))}
+.rodape .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.logo-full{height:56px;width:auto;color:#fff}
+.rodape p{margin:0;font-size:14px;line-height:1.7;color:rgba(255,255,255,.8);text-align:right}
+.rodape a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0;vertical-align:middle}
+
+@media (max-width:899px){
+  .servicos{padding-top:72px}
+  .servicos__head{grid-template-columns:1fr;gap:20px}.servicos__head>p{justify-self:start;font-size:17px}
+  .polias{height:200svh;margin-top:40px}
+  .polias__frame,.polias__caps,.polias__bar{width:min(100%,calc((100svh - var(--header) - 150px) * 4 / 5))}
+  .polias__frame{aspect-ratio:4/5}
+  .polias__caps{font-size:15px;gap:16px}
+  .polias__caps .cap-extra{display:none}
+  .cards{grid-template-columns:1fr;gap:16px;padding-block:64px 72px}
+  .card--foto{grid-template-columns:1fr}.card__img{aspect-ratio:3/2}
+  .card--texto{padding:26px 22px}.card--foto .card__body{padding:24px 22px}
+  .cta-band{flex-direction:column;align-items:stretch;padding:28px 22px}
+  .cta-band .btn{width:100%}
+  .como{grid-template-columns:1fr}
+  .como__img{aspect-ratio:4/5;min-height:0}
+  .como__text{padding:64px var(--gutter) 72px}
+  .passos li{grid-template-columns:44px 1fr;font-size:17px;padding:20px 0}
+  .contato{padding-block:72px}
+  .contato .wrap{grid-template-columns:1fr;gap:40px}
+  .contato .btn{width:100%}
+  .dados{padding:4px 22px}
+  .linhas{right:-260px;top:-200px;bottom:auto;width:480px;height:480px}
+  .rodape .wrap{flex-direction:column;align-items:flex-start}
+  .rodape p{text-align:left}
+  .logo-full{height:48px}
+}
+
+@media (prefers-reduced-motion:reduce){*{transition-duration:0s!important;animation-duration:0s!important}}
+</style>
+<link rel="stylesheet" href="assets/motion/motion.css">
+<style>/* depois da camada de movimento: as cores de hover são da marca */
+@media (hover:hover) and (pointer:fine){html:not([data-motion="off"]) .btn.btn--primary:hover{background:#A42E25;color:#fff}html:not([data-motion="off"]) .btn.btn--secondary:hover{background:#fff;color:var(--verde);border-color:#fff}html:not([data-motion="off"]) .btn.btn--white:hover{background:var(--branco);color:#A42E25}}</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Brazão Usinagem, início"><svg class="logo" role="img" aria-label="Brazão Usinagem" xmlns="http://www.w3.org/2000/svg" viewBox="78 74 495 153" fill="currentColor">    <path d="M223.77,100.25h-54.64v-25.22h-12.64v151.34h12.64v-25.23h54.64v-29.42l-25.22-21.03,25.22-21.02v-29.42h0Z"/>
+    <path d="M133.79,100.25h-54.64v29.42l25.22,21.02-25.22,21.03v29.42h54.64v25.23h12.64V75.03h-12.64V100.25Z"/>
+    <path d="M246.11,201.14h32.37l1.73-.11,1.7-.34,1.62-.55,1.5-.74,1.39-.91,1.25-1.08,1.1-1.23.94-1.36.75-1.47.56-1.58.34-1.67.12-1.7v-27.1l-.07-1.33-.21-1.32-.33-1.28-.46-1.23-.58-1.16-.68-1.1-.78-1.03-.88-.94-.97-.86-1.04-.76-.44-.26.39-.26,1.01-.77.92-.85.85-.94.75-1.01.65-1.07.55-1.14.44-1.19.33-1.25.19-1.29.07-1.29v-25.84l-.12-1.7-.34-1.67-.56-1.58-.75-1.47-.94-1.36-1.1-1.22-1.25-1.08-1.39-.92-1.5-.73-1.62-.55-1.7-.34-1.73-.11h-32.08V201.14ZM270.05,183.92h-4.62v-25.59h4.9s.23.06.23.06l.22.07.2.1.19.13.17.15.16.17.12.18.11.2.07.22.05.22.02.27v22.04l-.02.27-.05.22-.07.21-.11.21-.12.18-.16.17-.17.15-.19.13-.2.1-.22.07-.23.05L270.05,183.92ZM265.43,142.51v-25.31h4.33l.28.02.23.05.22.07.2.1.19.13.17.15.16.16.13.19.1.2.07.21.05.22.02.27v21.76l-.02.27-.05.23-.07.21-.11.2-.12.19-.16.16-.17.15-.19.13-.2.1-.22.08-.23.04-.28.02H265.43Z"/>
+    <path d="M297.24,100.4v100.74h19.33v-34.32l5.74,34.32h20.4l-7.44-37.08.3-.14,1.06-.63.99-.73.91-.82.83-.9.75-.99.65-1.05.54-1.11.44-1.17.33-1.23.19-1.26.07-1.27v-39.63l-.12-1.7-.34-1.67-.56-1.58-.76-1.47-.93-1.36-1.1-1.22-1.26-1.08-1.38-.92-1.51-.73-1.62-.55-1.7-.34-1.73-.11H297.24ZM320.89,149.13h-4.32v-31.93h4.32l.28.02.23.05.22.07.21.1.19.13.17.14.15.17.13.19.1.2.07.21.05.22.02.27v28.38l-.02.27-.05.23-.07.21-.1.2-.13.19-.15.16-.17.15-.19.13-.21.1-.22.07-.23.05L320.89,149.13Z"/>
+    <path d="M348.47,201.14h20.23l1.72-17.89h9.09l1.72,17.89h20.39l-13.09-100.74h-27.13L348.47,201.14ZM374.97,132.64l5.17,34.94h-10.34L374.97,132.64Z"/>
+    <path d="M429.85,117.2l-22.47,67.62v16.32h43.93v-17.22h-22.46l22.46-67.62v-15.9h-43.93v16.8H429.85Z"/>
+    <path d="M497.14,100.4h-27.13l-12.94,100.74h20.24l1.72-17.89h9.09l1.72,17.89h20.39L497.14,100.4ZM488.54,167.58h-10.14l5.17-34.94,5.17,34.94H488.54Z"/>
+    <polygon points="487.58 96.46 488.1 96.46 497.26 92.35 497.26 80.24 487.89 84.46 479.72 80.78 479.19 80.78 470.04 84.9 470.04 97.01 479.41 92.79 487.58 96.46"/>
+    <path d="M515.99,187.85l.12,1.77.36,1.73.59,1.65.79,1.54.98,1.42,1.15,1.28,1.31,1.12,1.44.96,1.58.77,1.68.58,1.77.35,1.81.12h18.2l1.81-.12,1.78-.35,1.68-.58,1.57-.77,1.45-.96,1.31-1.12,1.15-1.28.98-1.42.79-1.54.58-1.65.37-1.73.12-1.77v-74.16l-.12-1.77-.37-1.73-.58-1.65-.79-1.54-.98-1.42-1.15-1.28-1.31-1.12-1.45-.96-1.57-.77-1.68-.58-1.78-.35-1.81-.12h-18.2l-1.81.12-1.77.35-1.68.58-1.58.77-1.44.96-1.31,1.12-1.15,1.28-.98,1.42-.79,1.54-.59,1.65-.36,1.73-.12,1.77V187.85ZM539.93,183.92h-2.51l-.28-.02-.23-.05-.22-.07-.2-.1-.19-.13-.18-.15-.15-.17-.13-.18-.1-.21-.08-.21-.04-.22-.02-.27v-63.17l.02-.27.04-.22.08-.21.1-.2.13-.19.15-.16.18-.15.19-.13.2-.1.22-.07.23-.05.28-.02h2.51l.28.02.23.05.22.07.2.1.19.13.17.15.15.16.13.19.11.2.07.21.05.22.02.27v63.17l-.02.27-.05.22-.07.21-.11.21-.13.18-.15.17-.17.15-.19.13-.21.1-.21.07-.23.05L539.93,183.92Z"/>
+</svg></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-trabalhamos">Como trabalhamos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--primary btn--sm header-cta" href="tel:+551140442214">(11) 4044-2214</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-celular" aria-label="Abrir menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="menu-celular" aria-hidden="true">
+  <nav aria-label="Menu do celular">
+    <a href="#servicos">Serviços</a>
+    <a href="#como-trabalhamos">Como trabalhamos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn--primary" href="https://wa.me/551140442214?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Braz%C3%A3o%20e%20quero%20pedir%20um%20or%C3%A7amento.">Pedir orçamento pelo WhatsApp</a>
+  <a class="tel" href="tel:+551140442214">Ligar: (11) 4044-2214</a>
+</div>
+<main id="conteudo">
+  <section class="hero" id="topo" data-enter aria-labelledby="hero-h">
+    <div class="hero__text">
+      <p class="label">Diadema · SP · desde 1991</p>
+      <h1 id="hero-h">Usinagem, caldeiraria e manutenção industrial.</h1>
+      <p class="hero__lead">Traga a amostra gasta ou o desenho. A gente mede, usina e te entrega a peça pronta pra voltar a rodar.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://wa.me/551140442214?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Braz%C3%A3o%20e%20quero%20pedir%20um%20or%C3%A7amento."><span class="only-desktop">Pedir orçamento</span><span class="only-mobile">Pedir orçamento pelo WhatsApp</span></a>
+        <a class="btn btn--secondary" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <figure class="hero__media">
+      <img src="img/medicao-1600.webp" srcset="img/medicao-900.webp 900w, img/medicao-1600.webp 1600w" sizes="(max-width:899px) 100vw, 56vw" width="1600" height="1600" alt="Mãos medindo com paquímetro uma polia recém-usinada, com a polia gasta e o desenho técnico sobre a bancada" fetchpriority="high">
+    </figure>
+  </section>
+  <section class="servicos" id="servicos" aria-labelledby="serv-h">
+    <div class="wrap servicos__head">
+      <div><p class="sec-label">Serviços</p><h2 id="serv-h">Da amostra à peça, no mesmo endereço.</h2></div>
+      <p>Usinagem, peças sob medida, manutenção, caldeiraria e instalação de equipamentos. Quem recebe a amostra é quem entrega a peça.</p>
+    </div>
+    <div class="polias" data-polias>
+      <div class="polias__sticky">
+        <div class="wrap polias__inner">
+          <figure class="polias__frame">
+            <img src="img/polias-1200.webp" srcset="img/polias-1200.webp 1200w, img/polias-2000.webp 2000w" sizes="(max-width:899px) 230vw, 170vw" width="2000" height="2000" alt="Polia gasta pelo uso ao lado da polia nova usinada pela Brazão, sobre o desenho técnico" fetchpriority="low">
+          </figure>
+          <div class="polias__bar" aria-hidden="true"><i></i></div>
+          <div class="polias__caps">
+            <p class="on"><span>01</span>A amostra gasta</p>
+            <p><span>02</span>A peça nova<em class="cap-extra">, pronta pra máquina</em></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap cards">
+      <article class="card card--foto">
+        <figure class="card__img"><img src="img/cavaco-1200.webp" srcset="img/cavaco-700.webp 700w, img/cavaco-1200.webp 1200w" sizes="(max-width:899px) 100vw, 60vw" width="1200" height="964" alt="Barra de aço sendo torneada, com o cavaco saindo em espiral" loading="lazy"></figure>
+        <div class="card__body"><h3>Usinagem em geral</h3><p>Torneamento e usinagem de peças sob medida, do jeito que a máquina pede. É o coração da oficina desde 1991.</p></div>
+      </article>
+
+      <article class="card card--texto"><h3>Manutenção industrial</h3><p>Recuperação de peças e equipamentos parados, pra linha voltar a produzir.</p></article>
+      <article class="card card--texto"><h3>Peças por desenho ou amostra</h3><p>Mandou o desenho técnico ou a peça gasta, a gente mede e faz igual.</p></article>
+      <article class="card card--texto"><h3>Caldeiraria</h3><p>Serviços de caldeiraria em geral, sob medida para a sua necessidade.</p></article>
+      <article class="card card--texto"><h3>Instalação e conserto</h3><p>Instalação e conserto de equipamentos industriais, na sua empresa.</p></article>
+      <div class="cta-band">
+        <p>Tem uma peça parada? Manda a foto que a gente orça.</p>
+        <a class="btn btn--white" href="https://wa.me/551140442214?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Braz%C3%A3o%20e%20quero%20pedir%20um%20or%C3%A7amento.">Pedir orçamento pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="como" id="como-trabalhamos" aria-labelledby="como-h">
+    <figure class="como__img"><img src="img/polo-1000.webp" srcset="img/polo-700.webp 700w, img/polo-1000.webp 1000w" sizes="(max-width:899px) 100vw, 42vw" width="1000" height="1333" alt="Detalhe da camisa polo verde da Brazão com o logo bordado" loading="lazy"></figure>
+    <div class="como__text">
+      <p class="sec-label">Como trabalhamos</p>
+      <h2 id="como-h">Quatro passos, um responsável.</h2>
+      <ol class="passos" data-passos>
+        <li><b>01</b><span>Você manda a amostra, o desenho ou uma foto da peça.</span></li>
+        <li><b>02</b><span>A gente mede, confere o material e passa o orçamento.</span></li>
+        <li><b>03</b><span>A peça é usinada e inspecionada antes de sair da oficina.</span></li>
+        <li><b>04</b><span>Entrega com etiqueta de identificação e nota fiscal.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" aria-labelledby="cont-h">
+    <svg class="linhas" viewBox="0 0 620 620" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="310" cy="310" r="40"/><circle cx="310" cy="310" r="68"/><circle cx="310" cy="310" r="96"/><circle cx="310" cy="310" r="124"/><circle cx="310" cy="310" r="152"/><circle cx="310" cy="310" r="180"/><circle cx="310" cy="310" r="208"/><circle cx="310" cy="310" r="236"/><circle cx="310" cy="310" r="264"/><circle cx="310" cy="310" r="292"/></svg>
+    <div class="wrap">
+      <div>
+        <p class="sec-label">Contato</p>
+        <h2 id="cont-h">Mande a peça. A gente responde com o orçamento.</h2>
+        <p class="contato__lead">Pode mandar a foto da peça ou o desenho direto pelo WhatsApp. Se preferir, liga ou passa aqui na oficina.</p>
+        <a class="btn btn--primary" href="https://wa.me/551140442214?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Braz%C3%A3o%20e%20quero%20pedir%20um%20or%C3%A7amento.">Pedir orçamento pelo WhatsApp</a>
+      </div>
+      <dl class="dados">
+        <div><dt>Telefone e WhatsApp</dt><dd><a href="tel:+551140442214">(11) 4044-2214</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contato@brazaousinagem.com.br">contato@brazaousinagem.com.br</a></dd></div>
+        <div><dt>Endereço</dt><dd>Rua Jacareí, 140 · Parque Jaboticabeiras<br>Diadema · SP · 09920-370</dd><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Jacare%C3%AD%2C%20140%2C%20Diadema%20SP">Ver no mapa</a></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer class="rodape">
+  <div class="wrap">
+    <svg class="logo-full" role="img" aria-label="Brazão Usinagem, desde 1991" xmlns="http://www.w3.org/2000/svg" viewBox="78 74 495 178" fill="currentColor">    <path d="M223.77,100.25h-54.64v-25.22h-12.64v151.34h12.64v-25.23h54.64v-29.42l-25.22-21.03,25.22-21.02v-29.42h0Z"/>
+    <path d="M133.79,100.25h-54.64v29.42l25.22,21.02-25.22,21.03v29.42h54.64v25.23h12.64V75.03h-12.64V100.25Z"/>
+    <path d="M246.11,201.14h32.37l1.73-.11,1.7-.34,1.62-.55,1.5-.74,1.39-.91,1.25-1.08,1.1-1.23.94-1.36.75-1.47.56-1.58.34-1.67.12-1.7v-27.1l-.07-1.33-.21-1.32-.33-1.28-.46-1.23-.58-1.16-.68-1.1-.78-1.03-.88-.94-.97-.86-1.04-.76-.44-.26.39-.26,1.01-.77.92-.85.85-.94.75-1.01.65-1.07.55-1.14.44-1.19.33-1.25.19-1.29.07-1.29v-25.84l-.12-1.7-.34-1.67-.56-1.58-.75-1.47-.94-1.36-1.1-1.22-1.25-1.08-1.39-.92-1.5-.73-1.62-.55-1.7-.34-1.73-.11h-32.08V201.14ZM270.05,183.92h-4.62v-25.59h4.9s.23.06.23.06l.22.07.2.1.19.13.17.15.16.17.12.18.11.2.07.22.05.22.02.27v22.04l-.02.27-.05.22-.07.21-.11.21-.12.18-.16.17-.17.15-.19.13-.2.1-.22.07-.23.05L270.05,183.92ZM265.43,142.51v-25.31h4.33l.28.02.23.05.22.07.2.1.19.13.17.15.16.16.13.19.1.2.07.21.05.22.02.27v21.76l-.02.27-.05.23-.07.21-.11.2-.12.19-.16.16-.17.15-.19.13-.2.1-.22.08-.23.04-.28.02H265.43Z"/>
+    <path d="M297.24,100.4v100.74h19.33v-34.32l5.74,34.32h20.4l-7.44-37.08.3-.14,1.06-.63.99-.73.91-.82.83-.9.75-.99.65-1.05.54-1.11.44-1.17.33-1.23.19-1.26.07-1.27v-39.63l-.12-1.7-.34-1.67-.56-1.58-.76-1.47-.93-1.36-1.1-1.22-1.26-1.08-1.38-.92-1.51-.73-1.62-.55-1.7-.34-1.73-.11H297.24ZM320.89,149.13h-4.32v-31.93h4.32l.28.02.23.05.22.07.21.1.19.13.17.14.15.17.13.19.1.2.07.21.05.22.02.27v28.38l-.02.27-.05.23-.07.21-.1.2-.13.19-.15.16-.17.15-.19.13-.21.1-.22.07-.23.05L320.89,149.13Z"/>
+    <path d="M348.47,201.14h20.23l1.72-17.89h9.09l1.72,17.89h20.39l-13.09-100.74h-27.13L348.47,201.14ZM374.97,132.64l5.17,34.94h-10.34L374.97,132.64Z"/>
+    <path d="M429.85,117.2l-22.47,67.62v16.32h43.93v-17.22h-22.46l22.46-67.62v-15.9h-43.93v16.8H429.85Z"/>
+    <path d="M497.14,100.4h-27.13l-12.94,100.74h20.24l1.72-17.89h9.09l1.72,17.89h20.39L497.14,100.4ZM488.54,167.58h-10.14l5.17-34.94,5.17,34.94H488.54Z"/>
+    <polygon points="487.58 96.46 488.1 96.46 497.26 92.35 497.26 80.24 487.89 84.46 479.72 80.78 479.19 80.78 470.04 84.9 470.04 97.01 479.41 92.79 487.58 96.46"/>
+    <path d="M515.99,187.85l.12,1.77.36,1.73.59,1.65.79,1.54.98,1.42,1.15,1.28,1.31,1.12,1.44.96,1.58.77,1.68.58,1.77.35,1.81.12h18.2l1.81-.12,1.78-.35,1.68-.58,1.57-.77,1.45-.96,1.31-1.12,1.15-1.28.98-1.42.79-1.54.58-1.65.37-1.73.12-1.77v-74.16l-.12-1.77-.37-1.73-.58-1.65-.79-1.54-.98-1.42-1.15-1.28-1.31-1.12-1.45-.96-1.57-.77-1.68-.58-1.78-.35-1.81-.12h-18.2l-1.81.12-1.77.35-1.68.58-1.58.77-1.44.96-1.31,1.12-1.15,1.28-.98,1.42-.79,1.54-.59,1.65-.36,1.73-.12,1.77V187.85ZM539.93,183.92h-2.51l-.28-.02-.23-.05-.22-.07-.2-.1-.19-.13-.18-.15-.15-.17-.13-.18-.1-.21-.08-.21-.04-.22-.02-.27v-63.17l.02-.27.04-.22.08-.21.1-.2.13-.19.15-.16.18-.15.19-.13.2-.1.22-.07.23-.05.28-.02h2.51l.28.02.23.05.22.07.2.1.19.13.17.15.15.16.13.19.11.2.07.21.05.22.02.27v63.17l-.02.27-.05.22-.07.21-.11.21-.13.18-.15.17-.17.15-.19.13-.21.1-.21.07-.23.05L539.93,183.92Z"/>
+    <g>
+      <path d="M391.52,249.71q-2.16,0-3.73-.97t-2.43-3.02-.85-5.27.86-5.22,2.42-3,3.49-.96q1.2,0,2.22.27,1,.26,1.77.81.78.55,1.31,1.36h.2v-8.65h4.1v24.25h-3.39l-.35-2.35h-.23q-.84,1.37-2.25,2.07Q393.23,249.71,391.52,249.71ZM392.79,246.19q1.4,0,2.28-.64.87-.63,1.29-1.84.42-1.21.42-2.95v-.44q0-1.31-.23-2.34-.24-1.05-.72-1.75-.49-.71-1.25-1.07-.75-.38-1.79-.38-1.51,0-2.4.59-.89.59-1.27,1.81-.39,1.22-.39,3.1v.48q0,1.84.39,3.05.38,1.21,1.27,1.79Q391.28,246.19,392.79,246.19Z"/>
+      <path d="M412.82,249.71q-2.82,0-4.7-.98t-2.81-3.04-.94-5.2.94-5.22,2.81-3.01,4.7-.99q2.54,0,4.27.95,1.73.95,2.6,2.94.88,1.98.88,5.12v1.21h-12.02q.07,1.65.51,2.77.43,1.12,1.36,1.68.93.55,2.43.55.76,0,1.45-.2.67-.2,1.17-.61.5-.43.78-1.07.29-.63.29-1.47h4.03q0,1.68-.59,2.91-.59,1.25-1.64,2.05-1.07.81-2.47,1.21Q414.46,249.71,412.82,249.71ZM408.62,238.61h7.69q0-1.11-.26-1.88-.25-.77-.7-1.28-.45-.5-1.09-.72-.63-.22-1.44-.22-1.32,0-2.21.44-.88.44-1.35,1.34Q408.8,237.2,408.62,238.61Z"/>
+      <path d="M430.93,249.71q-1.91,0-3.36-.41t-2.41-1.16-1.46-1.73-.48-2.16c0-.11,0-.22,0-.31s.03-.16.03-.19h4.03v.25q.02.92.56,1.47.54.56,1.42.79.86.23,1.84.23.88,0,1.66-.18.79-.18,1.3-.61.53-.42.53-1.09,0-.86-.67-1.34-.68-.46-1.76-.77-1.1-.3-2.33-.63-1.11-.31-2.22-.67-1.11-.38-2-.94-.88-.57-1.44-1.48-.55-.91-.55-2.25,0-1.31.57-2.29.56-.96,1.58-1.62,1-.66,2.37-.99,1.38-.34,2.99-.34,1.58,0,2.87.34,1.29.33,2.25.95.95.63,1.47,1.52.53.89.53,1.96,0,.23-.03.47c0,.15-.01.25-.01.26h-3.99v-.23q0-.63-.39-1.08-.38-.46-1.11-.72-.72-.27-1.79-.27-.81,0-1.41.13-.61.14-.98.37-.4.23-.59.53c-.13.2-.21.43-.21.68q0,.63.5,1,.51.37,1.37.64.85.27,1.85.56,1.21.35,2.49.7,1.27.35,2.37.89,1.08.54,1.76,1.5.67.98.67,2.59,0,1.53-.59,2.63-.58,1.09-1.65,1.75-1.05.64-2.47.95Q432.61,249.71,430.93,249.71Z"/>
+      <path d="M448.34,249.71q-2.15,0-3.73-.97t-2.42-3.02-.86-5.27.87-5.22,2.41-3,3.49-.96q1.21,0,2.22.27,1,.26,1.77.81.78.55,1.32,1.36h.2v-8.65h4.1v24.25h-3.4l-.34-2.35h-.23q-.84,1.37-2.26,2.07Q450.06,249.71,448.34,249.71ZM449.62,246.19q1.4,0,2.28-.64.86-.63,1.29-1.84.42-1.21.42-2.95v-.44q0-1.31-.24-2.34-.23-1.05-.72-1.75-.48-.71-1.24-1.07-.76-.38-1.79-.38-1.52,0-2.41.59-.89.59-1.27,1.81-.39,1.22-.39,3.1v.48q0,1.84.39,3.05.38,1.21,1.27,1.79Q448.1,246.19,449.62,246.19Z"/>
+      <path d="M469.65,249.71q-2.82,0-4.7-.98t-2.82-3.04-.94-5.2.94-5.22,2.82-3.01,4.7-.99q2.54,0,4.27.95,1.73.95,2.6,2.94.88,1.98.88,5.12v1.21h-12.02q.07,1.65.51,2.77.43,1.12,1.36,1.68.91.55,2.42.55.77,0,1.46-.2.65-.2,1.17-.61.5-.43.78-1.07.29-.63.29-1.47h4.03q0,1.68-.59,2.91-.6,1.25-1.65,2.05-1.06.81-2.46,1.21Q471.28,249.71,469.65,249.71ZM465.45,238.61h7.68q0-1.11-.25-1.88-.25-.77-.71-1.28-.45-.5-1.08-.72-.64-.22-1.44-.22-1.32,0-2.21.44-.88.44-1.35,1.34Q465.61,237.2,465.45,238.61Z"/>
+      <path d="M488.69,249.31v-3.35h5.54v-14.5h-5.56v-2.51q1-.1,2.35-.49t2.77-.95,2.55-1.21h2.02v19.66h5.1v3.35H488.69Z"/>
+      <path d="M514.06,249.71q-2.52,0-4.09-.95t-2.32-2.58-.74-3.64h4.16q0,1.2.32,2.06.31.86,1.02,1.31.71.45,1.82.45,1.63,0,2.46-.89.82-.89,1.11-2.55.28-1.66.32-3.91c-.12.16-.39.41-.83.74q-.65.51-1.71.91-1.06.4-2.43.4-2.41,0-3.96-1-1.54-.99-2.29-2.71-.76-1.73-.76-3.87,0-2.35,1.01-4.04,1-1.7,2.75-2.63,1.74-.91,3.96-.91,1.98,0,3.55.56,1.58.57,2.69,1.87,1.11,1.29,1.67,3.45.57,2.17.57,5.36,0,3.55-.55,5.99-.56,2.42-1.61,3.86-1.06,1.44-2.6,2.09Q516.03,249.71,514.06,249.71ZM514.09,237.77q1.27,0,2.11-.55.85-.56,1.25-1.52.4-.98.4-2.22,0-1.21-.4-2.16-.4-.97-1.25-1.52-.84-.55-2.11-.55-1.28,0-2.09.57-.82.57-1.22,1.52-.41.96-.41,2.17,0,1.25.41,2.2.39.95,1.22,1.51Q512.81,237.77,514.09,237.77Z"/>
+      <path d="M533.35,249.71q-2.52,0-4.09-.95t-2.32-2.58-.74-3.64h4.16q0,1.2.31,2.06.33.86,1.03,1.31.71.45,1.82.45,1.64,0,2.46-.89.82-.89,1.11-2.55.28-1.66.32-3.91c-.11.16-.39.41-.83.74q-.65.51-1.71.91-1.06.4-2.43.4-2.41,0-3.96-1-1.54-.99-2.3-2.71-.75-1.73-.75-3.87,0-2.35,1.01-4.04,1-1.7,2.75-2.63,1.74-.91,3.96-.91,1.98,0,3.55.56,1.57.57,2.68,1.87,1.11,1.29,1.69,3.45.56,2.17.56,5.36,0,3.55-.55,5.99-.56,2.42-1.61,3.86-1.06,1.44-2.6,2.09Q535.32,249.71,533.35,249.71ZM533.38,237.77q1.27,0,2.11-.55.84-.56,1.25-1.52.4-.98.4-2.22,0-1.21-.4-2.16-.41-.97-1.25-1.52-.84-.55-2.11-.55-1.28,0-2.1.57-.81.57-1.22,1.52-.4.96-.4,2.17,0,1.25.4,2.2.41.95,1.22,1.51Q532.1,237.77,533.38,237.77Z"/>
+      <path d="M546.59,249.31v-3.35h5.54v-14.5h-5.57v-2.51q1.01-.1,2.36-.49t2.77-.95,2.55-1.21h2.02v19.66h5.1v3.35H546.59Z"/>
+    </g></svg>
+    <p>Rua Jacareí, 140 · Diadema · SP<br><a href="tel:+551140442214">(11) 4044-2214</a> · <a href="mailto:contato@brazaousinagem.com.br">contato@brazaousinagem.com.br</a><br>© 2026 Brazão Usinagem</p>
+  </div>
+</footer>
+<script>
+(()=>{const b=document.querySelector('.menu-btn'),m=document.getElementById('menu-celular');
+const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');m.classList.toggle('is-open',o);m.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':''};
+b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
+</script>
+<script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)');if(rm.matches)return;
+const clamp=x=>Math.max(0,Math.min(1,x)),smooth=t=>t*t*(3-2*t);
+const pol=document.querySelector('[data-polias]'),fr=pol.querySelector('.polias__frame'),img=fr.querySelector('img'),bar=pol.querySelector('.polias__bar i'),caps=pol.querySelectorAll('.polias__caps p');
+const pas=document.querySelector('[data-passos]'),lis=[...pas.children];
+document.documentElement.classList.add('is-live');
+let fw=0,fh=0,iw=0,ty=0;
+function size(){fw=fr.clientWidth;fh=fr.clientHeight;iw=fw*(fh>fw?2.0:1.7);img.style.width=iw+'px';ty=Math.min(0,Math.max(fh-iw,fh/2-.56*iw));}
+function frame(){const r=pol.getBoundingClientRect(),st=pol.querySelector('.polias__sticky').offsetHeight;
+ const p=clamp(-r.top/(r.height-st)+(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header'))||0)/(r.height-st));
+ const k=smooth(clamp((p-.25)/.5));
+ img.style.transform=`translate3d(${(fw-iw)*k}px,${ty}px,0)`;bar.style.transform=`scaleX(${k})`;
+ caps[0].classList.toggle('on',k<.5);caps[1].classList.toggle('on',k>=.5);
+ const q=pas.getBoundingClientRect(),m=clamp((innerHeight*.8-q.top)/(q.height));
+ lis.forEach((li,i)=>li.classList.toggle('on',m>i/lis.length+.02));}
+let raf=0;const tick=()=>{raf=0;frame()};
+addEventListener('scroll',()=>{raf||(raf=requestAnimationFrame(tick))},{passive:true});
+addEventListener('resize',()=>{size();frame()});
+img.complete?size():img.addEventListener('load',size);size();frame();
+})();
+</script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>
